@@ -1,0 +1,11 @@
+from model.model import Model
+
+# 🚨 FILE DI TEST RAPIDO (per testare DAO e Model in console senza avviare la GUI Flet!)
+model = Model()
+luoghi = model.get_luoghi()
+for luogo in luoghi:
+    print(luogo)
+
+
+model.crea_grafo() # Crea il grafo in model.grafo
+print(model.grafo)
