@@ -1,0 +1,15 @@
+from database.DAO import DAO
+
+# 🚨 FILE DI TEST RAPIDO PER IL DAO (per verificare subito connessione DB, connector.cnf e query SQL!)
+authors = DAO.read_all_authors()
+
+# NOTA: sorted(authors) funziona grazie al metodo __lt__ definito nella dataclass Author
+sorted_authors = sorted(authors)
+
+for author in sorted_authors:
+    print(author)
+
+# NOTA: dopo aver aggiunto il parametro dizionario_autori al DAO, questa chiamata richiede il dizionario come argomento
+rows = DAO.read_all_collaborations()
+for row in rows:
+    print(row)
