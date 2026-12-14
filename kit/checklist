@@ -1,0 +1,18 @@
+# ==============================================================================
+# [CHECKLIST ESAME] Controllo rapido prima e durante le 2 ore in LAIB
+# ==============================================================================
+# 1. [SETUP] Login GitHub -> Fork & Clone -> XAMPP MySQL Start -> Import SQL in DBeaver.
+# 2. [DB] Controlla tipi colonne in DBeaver: DECIMAL va sempre convertito con float(...).
+# 3. [DTO] Aggiungi __hash__ e __eq__ (su id) a ogni classe usata come NODO del grafo.
+# 4. [SQL] Parametro singolo -> virgola obbligatoria: cursor.execute(q, (x,)).
+# 5. [SQL] Se una query con HAVING/DISTINCT ti blocca -> SELECT semplice e filtra in Python.
+# 6. [NX] Chiama SEMPRE l'attributo peso "weight" su add_edge(u, v, weight=...).
+# 7. [NX] Proteggi SEMPRE Dijkstra / shortest_path con try / except nx.NetworkXNoPath.
+# 8. [NX] Su DiGraph, neighbors(u) da i successori uscenti; usa G.clear() a ogni rebuild.
+# 9. [REC] Init minimo = float("inf") | Init massimo = -1 (o -float("inf")).
+# 10. [REC] Nel caso base: salva list(parziale) / deepcopy(parziale) + metti SEMPRE return!
+# 11. [REC] Ricorda parziale.pop() (backtracking) e pruning (if peso >= best: return).
+# 12. [FLET] Crea bottoni con on_click in load_interface() (NON in __init__).
+# 13. [FLET] dd.value e SEMPRE una stringa -> fai int(dd.value) prima di id_map[...].
+# 14. [FLET] Dopo aver abilitato controlli o aggiunto Text, chiama sempre update() / update_page().
+# 15. [CONSEGNA] Fai UN SOLO git push finale al segnale dei docenti (mai push multipli!).
